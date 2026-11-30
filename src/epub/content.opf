@@ -67,8 +67,8 @@
 		<link href="https://en.wikipedia.org/wiki/Jacek_Malczewski" refines="#artist" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n50042225.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
-		<dc:contributor id="transcriber-1">spend</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">spend</meta>
+		<dc:contributor id="transcriber-1">sp1nd</dc:contributor>
+		<meta property="file-as" refines="#transcriber-1">sp1nd</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-2">Ernest Schaal</dc:contributor>
 		<meta property="file-as" refines="#transcriber-2">Schaal, Ernest</meta>
